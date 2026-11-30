@@ -15,8 +15,8 @@ int main(){
 const int a=10;
 
 int interi[a];
-int potenza[a];
-int radice[a];
+double potenza[a];
+double radice[a];
 
 for(int i=0;i<a;i++){
 
